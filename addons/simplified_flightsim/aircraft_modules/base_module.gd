@@ -38,6 +38,7 @@
 class_name AircraftModule
 extends Node
 
+# VINI - why its here if control is the only one who uses? I imagine...
 @export var ReceiveInput: bool = false
 @export var ProcessPhysics: bool = false
 @export var ProcessRender: bool = false
@@ -51,8 +52,6 @@ var aircraft = null
 func setup(aircraft_node):
 	aircraft = aircraft_node
 
-#func receive_input(event):
-#	pass
 
 #func process_physic_frame(delta):
 #	pass

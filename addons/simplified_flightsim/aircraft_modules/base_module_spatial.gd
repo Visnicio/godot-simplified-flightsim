@@ -52,9 +52,6 @@ var aircraft = null
 func setup(aircraft_node):
 	aircraft = aircraft_node
 
-#func receive_input(event):
-#	pass
-
 #func process_physic_frame(delta):
 #	pass
 

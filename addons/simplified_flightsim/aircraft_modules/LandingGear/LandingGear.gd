@@ -68,10 +68,6 @@ func setup(aircraft_node):
 	
 	request_update_interface()
 
-
-#func receive_input(event):
-#	pass
-
 #func process_physic_frame(delta):
 #	pass
 
