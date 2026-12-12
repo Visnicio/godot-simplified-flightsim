@@ -24,7 +24,7 @@ class_name AircraftModule_ControlEnergyContainer
 @export var SearchTag: String = ""
 @export var ControlActive: bool = true
 
-@export var KeyToggle: KeyScancodes = KeyScancodes.KEY_Z
+@export var KeyToggle: Key = Key.KEY_Z
 
 var energy_containers = []
 

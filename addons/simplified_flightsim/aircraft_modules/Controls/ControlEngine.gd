@@ -27,13 +27,13 @@ class_name AircraftModule_ControlEngine
 @export var SearchTag: String = ""
 @export var ControlActive: bool = true
 
-@export var KeyStart: KeyScancodes = KeyScancodes.KEY_P
-@export var KeyStop: KeyScancodes = KeyScancodes.KEY_O
-@export var KeyUp: KeyScancodes = KeyScancodes.KEY_F
-@export var KeyDown: KeyScancodes = KeyScancodes.KEY_V
-@export var KeyMax: KeyScancodes = KeyScancodes.KEY_3
-@export var KeyMid: KeyScancodes = KeyScancodes.KEY_2
-@export var KeyMin: KeyScancodes = KeyScancodes.KEY_1
+@export var KeyStart: Key = Key.KEY_P
+@export var KeyStop: Key = Key.KEY_O
+@export var KeyUp: Key = Key.KEY_F
+@export var KeyDown: Key = Key.KEY_V
+@export var KeyMax: Key = Key.KEY_3
+@export var KeyMid: Key = Key.KEY_2
+@export var KeyMin: Key = Key.KEY_1
 
 var engine_modules = []
 
