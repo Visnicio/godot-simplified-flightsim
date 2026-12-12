@@ -2,6 +2,11 @@
 class_name Aircraft
 extends RigidBody3D
 
+enum EnergyType {
+	FUEL,
+	BATTERY
+}
+
 signal crashed(impact_velocity)
 signal parked
 signal moved

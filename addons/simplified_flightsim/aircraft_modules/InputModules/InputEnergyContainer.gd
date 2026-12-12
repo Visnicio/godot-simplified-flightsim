@@ -15,7 +15,7 @@
 #   settings (which is probably what you should do for a regular game)
 
 extends AircraftInputModule
-class_name AircraftModule_ControlEnergyContainer
+class_name AircraftModule_InputEnergyContainer
 
 # Restricting containers to a tag can be used to control a group of containers only
 # e.g. you can use RestrictEnergyContainerToTag=true and SearchTag="3" in the 

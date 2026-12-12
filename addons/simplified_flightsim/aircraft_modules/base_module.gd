@@ -53,8 +53,8 @@ func setup(aircraft_node):
 	aircraft = aircraft_node
 
 
-#func process_physic_frame(delta):
-#	pass
+func process_physic_frame(delta):
+	pass
 
-#func process_render_frame(delta):
-#	pass
+func process_render_frame(delta):
+	pass

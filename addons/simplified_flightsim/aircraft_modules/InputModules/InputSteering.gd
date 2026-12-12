@@ -15,7 +15,7 @@
 #   settings (which is probably what you should do for a regular game)
 
 extends AircraftInputModule
-class_name AircraftModule_ControlSteering
+class_name AircraftModule_InputSteering
 
 ## There should be only one steering and one steering control in the aircraft
 var steering_module: AircraftModule_Steering = null

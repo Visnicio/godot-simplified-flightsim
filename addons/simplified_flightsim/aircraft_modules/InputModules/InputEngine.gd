@@ -15,7 +15,7 @@
 #   settings (which is probably what you should do for a regular game)
 
 extends AircraftInputModule
-class_name AircraftModule_ControlEngine
+class_name AircraftModule_InputEngine
 
 
 

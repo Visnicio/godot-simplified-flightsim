@@ -15,7 +15,7 @@
 #   settings (which is probably what you should do for a regular game)
 
 extends AircraftInputModule
-class_name AircraftModule_ControlLandingGear
+class_name AircraftModule_InputLandingGear
 
 # Restricting landing gears to a tag can be used to control a group of gears only
 # e.g. you can use RestrictGearToTag=true and SearchTag="wheels" in the 

@@ -231,7 +231,15 @@ shape = SubResource("19")
 
 [node name="AircraftModule_EnergyContainer" type="Node" parent="Aircraft" unique_id=1536724135]
 script = ExtResource("6_f1kuo")
+ContainerActive = null
+MaxCapacity = null
 UINode = NodePath("../../Interface/UIFuelLevel")
+ProcessPhysics = null
+ProcessRender = null
+ModuleType = null
+ModuleTags = null
+UsesEnergy = null
+EnergyType = null
 metadata/_custom_type_script = "uid://8vltlnxi8epo"
 
 [node name="AircraftModule_Engine" type="Node3D" parent="Aircraft" unique_id=1591586985]

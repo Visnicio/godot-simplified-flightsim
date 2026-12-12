@@ -57,6 +57,8 @@ func setup(aircraft_node):
 	aircraft = aircraft_node
 	request_update_interface()
 
+func process_render_frame(delta) -> void:
+	pass
 
 func process_physic_frame(delta):
 	if aircraft and is_engine_working:

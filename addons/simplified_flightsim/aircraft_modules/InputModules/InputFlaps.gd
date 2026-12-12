@@ -15,7 +15,7 @@
 #   settings (which is probably what you should do for a regular game)
 
 extends AircraftInputModule
-class_name AircraftModule_ControlFlaps
+class_name AircraftModule_InputFlaps
 
 # There should be only one flaps and one flaps control in the aircraft
 var flaps_module: AircraftModule_Flaps = null

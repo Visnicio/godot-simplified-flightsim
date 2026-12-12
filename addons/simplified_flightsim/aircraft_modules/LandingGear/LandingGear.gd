@@ -68,11 +68,10 @@ func setup(aircraft_node):
 	
 	request_update_interface()
 
-#func process_physic_frame(delta):
-#	pass
-
-#func process_render_frame(delta):
-#	pass
+func process_physic_frame(delta: float) -> void:
+	pass
+func process_render_frame(delta) -> void:
+	pass
 
 func _on_move_timer_timeout():
 	if is_deploying:
