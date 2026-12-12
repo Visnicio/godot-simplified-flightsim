@@ -35,7 +35,6 @@ var axis_z = 0.0 # Usually ailerons
 var energy_failed = false
 
 func _ready():
-	ProcessPhysics = true
 	ModuleType = "steering"
 	#UsesEnergy = true # obsolete, set from inspector
 	#EnergyType = "fuel" # obsolete, set from inspector

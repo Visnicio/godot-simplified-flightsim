@@ -49,7 +49,6 @@ func _ready():
 	if ui_node:
 		connect("update_interface", Callable(ui_node, "update_interface"))
 	
-	ProcessPhysics = true
 	ModuleType = "engine"
 	UsesEnergy = true
 	EnergyType = "fuel"
