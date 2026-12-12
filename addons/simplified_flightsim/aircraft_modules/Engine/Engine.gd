@@ -7,7 +7,6 @@ class_name AircraftModule_Engine
 signal update_interface(values)
 
 @export var PowerFactor: float = 20.0
-@export var EnginePosition: Vector3 = Vector3.ZERO # Deprecated, use node's own position instead
 
 @export var EngineSoundLoop: AudioStream
 @export var EngineSoundStart: AudioStream
