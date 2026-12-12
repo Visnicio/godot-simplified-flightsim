@@ -262,10 +262,12 @@ metadata/_custom_type_script = "uid://0y17il2ynath"
 
 [node name="AircraftModule_ControlEngine" type="Node" parent="Aircraft" unique_id=1062714812]
 script = ExtResource("11_loyvw")
+ReceiveInput = true
 metadata/_custom_type_script = "uid://tar6fa1l3meh"
 
 [node name="AircraftModule_ControlLandingGear" type="Node" parent="Aircraft" unique_id=955348704]
 script = ExtResource("13_irqbj")
+ReceiveInput = true
 metadata/_custom_type_script = "uid://k7mh7rsgj3ty"
 
 [node name="AircraftModule_ControlFlaps" type="Node" parent="Aircraft" unique_id=1602177877]
@@ -279,6 +281,7 @@ metadata/_custom_type_script = "uid://biximbfwv38a5"
 
 [node name="AircraftModule_ControlSteering" type="Node" parent="Aircraft" unique_id=1649390613]
 script = ExtResource("12_ls6y8")
+ReceiveInput = true
 metadata/_custom_type_script = "uid://dqfd1gu1lnq41"
 
 [node name="CameraTripod" parent="." unique_id=926087640 instance=ExtResource("12")]
