@@ -1,29 +1,31 @@
-[gd_scene load_steps=71 format=3 uid="uid://di4mmbdu6qiv1"]
+[gd_scene format=3 uid="uid://di4mmbdu6qiv1"]
 
 [ext_resource type="Script" uid="uid://dkggpwlb700am" path="res://example/Example1_Simple.gd" id="1"]
 [ext_resource type="AudioStream" uid="uid://cvxa8h3yftguj" path="res://example/sfx/aircraft_modules/landing_gear/deploy.wav" id="2"]
+[ext_resource type="Script" uid="uid://crwdnos6pjkwr" path="res://addons/simplified_flightsim/Aircraft/Aircraft.gd" id="2_w8kwp"]
 [ext_resource type="AudioStream" uid="uid://ch1k8klfyw0mq" path="res://example/sfx/aircraft_modules/landing_gear/stow.wav" id="3"]
-[ext_resource type="PackedScene" uid="uid://dv78ai3rf4aco" path="res://addons/simplified_flightsim/aircraft_modules/EnergyContainer/EnergyContainer.tscn" id="4"]
 [ext_resource type="PackedScene" uid="uid://dsel16gi76dnm" path="res://example/ui/UIEnergyContainer/UIFuelLevel.tscn" id="5"]
-[ext_resource type="PackedScene" uid="uid://dup7ws0o8qt7u" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlSteering.tscn" id="6"]
-[ext_resource type="PackedScene" uid="uid://d0mgf4yjnwxgl" path="res://addons/simplified_flightsim/Aircraft/Aircraft.tscn" id="7"]
-[ext_resource type="PackedScene" uid="uid://c0dbjhw36fgwr" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlEngine.tscn" id="8"]
+[ext_resource type="Script" uid="uid://8vltlnxi8epo" path="res://addons/simplified_flightsim/aircraft_modules/EnergyContainer/EnergyContainer.gd" id="6_f1kuo"]
+[ext_resource type="Script" uid="uid://chmffgy12r3yc" path="res://addons/simplified_flightsim/aircraft_modules/Engine/Engine.gd" id="7_w8kwp"]
+[ext_resource type="Script" uid="uid://bc0rbo7jryq7a" path="res://addons/simplified_flightsim/aircraft_modules/Steering/Steering.gd" id="8_g68u7"]
 [ext_resource type="PackedScene" uid="uid://bpna5btnwpvpr" path="res://example/scenes/Airplane/visuals/Engine/Engine.tscn" id="9"]
+[ext_resource type="Script" uid="uid://he07kk30w3dq" path="res://addons/simplified_flightsim/aircraft_modules/Flaps/Flaps.gd" id="9_d3bmf"]
+[ext_resource type="AudioStream" uid="uid://d113roojokjhb" path="res://example/sfx/aircraft_modules/engine/engine.ogg" id="9_loyvw"]
 [ext_resource type="PackedScene" uid="uid://bu2hixfhu8ndm" path="res://example/ui/UIEnginePower/UIEnginePower.tscn" id="10"]
-[ext_resource type="PackedScene" uid="uid://147lejnm7i1t" path="res://addons/simplified_flightsim/aircraft_modules/Engine/Engine.tscn" id="11"]
+[ext_resource type="Script" uid="uid://0y17il2ynath" path="res://addons/simplified_flightsim/aircraft_modules/LandingGear/LandingGear.gd" id="10_00p5e"]
+[ext_resource type="AudioStream" uid="uid://bouv88p2spjty" path="res://example/sfx/aircraft_modules/engine/engine_start.wav" id="10_ls6y8"]
+[ext_resource type="Script" uid="uid://tar6fa1l3meh" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlEngine.gd" id="11_loyvw"]
 [ext_resource type="PackedScene" uid="uid://b1g724kq6318l" path="res://example/scenes/CameraTripod/CameraTripod.tscn" id="12"]
-[ext_resource type="PackedScene" uid="uid://b6eilqbs23fkx" path="res://addons/simplified_flightsim/aircraft_modules/Steering/Steering.tscn" id="13"]
+[ext_resource type="Script" uid="uid://dqfd1gu1lnq41" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlSteering.gd" id="12_ls6y8"]
+[ext_resource type="Script" uid="uid://k7mh7rsgj3ty" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlLandingGear.gd" id="13_irqbj"]
+[ext_resource type="Script" uid="uid://om06yw3lak6c" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlFlaps.gd" id="14_awyo3"]
 [ext_resource type="PackedScene" uid="uid://bgan3cw2iq6hy" path="res://example/scenes/Airplane/visuals/Flaps/Flaps.tscn" id="15"]
-[ext_resource type="PackedScene" uid="uid://d3mlb08vvkjde" path="res://addons/simplified_flightsim/aircraft_modules/LandingGear/LandingGear.tscn" id="16"]
-[ext_resource type="PackedScene" uid="uid://civhjhg0ygnyj" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlLandingGear.tscn" id="17"]
-[ext_resource type="PackedScene" uid="uid://c0g8yaf70ljy2" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlFlaps.tscn" id="18"]
+[ext_resource type="Script" uid="uid://biximbfwv38a5" path="res://addons/simplified_flightsim/aircraft_modules/Instruments/InstrumentAttitude.gd" id="15_krghr"]
 [ext_resource type="PackedScene" uid="uid://nhbm7re0glcb" path="res://example/scenes/Airplane/visuals/LandingGear/LandingGear.tscn" id="19"]
-[ext_resource type="PackedScene" uid="uid://bgfjreuu07ff1" path="res://addons/simplified_flightsim/aircraft_modules/Instruments/InstrumentAttitude.tscn" id="20"]
 [ext_resource type="Texture2D" uid="uid://bo81iive6ulsl" path="res://example/textures/kenney_prototypetextures/PNG/Light/texture_06.png" id="21_q2ulu"]
 [ext_resource type="PackedScene" uid="uid://bmut2y2xaqj6x" path="res://example/ui/UIAltSpeed/UIAltSpeed.tscn" id="22"]
 [ext_resource type="Texture2D" uid="uid://d3w7kvckn8jf6" path="res://example/textures/faux_asphalt/ground_asphalt_synth_12.png" id="22_rjld5"]
 [ext_resource type="PackedScene" uid="uid://c4dncgm8qjt7u" path="res://example/ui/UIFlaps/UIFlaps.tscn" id="23"]
-[ext_resource type="PackedScene" uid="uid://cch7hkd4w4ljm" path="res://addons/simplified_flightsim/aircraft_modules/Flaps/Flaps.tscn" id="24"]
 [ext_resource type="PackedScene" uid="uid://b8s77ar81hq22" path="res://example/ui/UILandingGear/UILandingGear.tscn" id="25"]
 [ext_resource type="PackedScene" uid="uid://dhg4sb4ifrvh8" path="res://example/ui/UIAttitude/UIAttitude.tscn" id="26"]
 [ext_resource type="AudioStream" uid="uid://cqkqskpah2gx7" path="res://example/sfx/aircraft_modules/flaps/flap_loop.ogg" id="27"]
@@ -168,446 +170,467 @@ size = Vector3(20, 0.5, 100)
 [sub_resource type="BoxShape3D" id="24"]
 size = Vector3(10, 8, 90)
 
-[node name="Example" type="Node3D"]
+[node name="Example" type="Node3D" unique_id=1781880162]
 script = ExtResource("1")
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1009394463]
 environment = SubResource("Environment_sg2lb")
 
-[node name="Aircraft" parent="." instance=ExtResource("7")]
-transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0.163289, 1.86217, -262.061)
-center_of_mass_mode = 1
+[node name="Aircraft" type="RigidBody3D" parent="." unique_id=1306482238]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 4.9289722, -263.63098)
+script = ExtResource("2_w8kwp")
+metadata/_custom_type_script = "uid://crwdnos6pjkwr"
 
-[node name="Model" type="Node3D" parent="Aircraft"]
+[node name="Model" type="Node3D" parent="Aircraft" unique_id=766416]
 
-[node name="StaticParts" type="Node3D" parent="Aircraft/Model"]
+[node name="StaticParts" type="Node3D" parent="Aircraft/Model" unique_id=186084813]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=1915583720]
 transform = Transform3D(1, -8.74228e-08, 8.74228e-08, 8.74228e-08, -4.37114e-08, -1, 8.74228e-08, 1, -4.37114e-08, 0, 0, -1.0191)
 mesh = SubResource("4")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance2" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance2" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=205272833]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 1.33447)
 mesh = SubResource("5")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance3" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance3" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=540950653]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.292487, -0.559304)
 mesh = SubResource("6")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance4" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance4" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=1011976316]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0388618, 2.33686)
 mesh = SubResource("7")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance5" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance5" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=1911291420]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.591909, 2.33686)
 mesh = SubResource("8")
 skeleton = NodePath("../..")
 
-[node name="MovingParts" type="Node3D" parent="Aircraft/Model"]
+[node name="MovingParts" type="Node3D" parent="Aircraft/Model" unique_id=488296426]
 
-[node name="Engine" parent="Aircraft/Model/MovingParts" instance=ExtResource("9")]
+[node name="Engine" parent="Aircraft/Model/MovingParts" unique_id=1531246889 instance=ExtResource("9")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.60584)
 
-[node name="Steering" parent="Aircraft/Model/MovingParts" instance=ExtResource("28")]
+[node name="Steering" parent="Aircraft/Model/MovingParts" unique_id=966839906 instance=ExtResource("28")]
 
-[node name="LandingGear" parent="Aircraft/Model/MovingParts" instance=ExtResource("19")]
+[node name="LandingGear" parent="Aircraft/Model/MovingParts" unique_id=1385926961 instance=ExtResource("19")]
 
-[node name="Flaps" parent="Aircraft/Model/MovingParts" instance=ExtResource("15")]
+[node name="Flaps" parent="Aircraft/Model/MovingParts" unique_id=1082064852 instance=ExtResource("15")]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Aircraft"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Aircraft" unique_id=955359437]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.49012e-08, 0.015686, -0.22049)
 shape = SubResource("9")
 
-[node name="LandingGearCollisionShape" type="CollisionShape3D" parent="Aircraft"]
+[node name="LandingGearCollisionShape" type="CollisionShape3D" parent="Aircraft" unique_id=1127708081]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.49012e-08, -0.872238, -0.800049)
 shape = SubResource("19")
 
-[node name="EnergyContainer" parent="Aircraft" instance=ExtResource("4")]
+[node name="AircraftModule_EnergyContainer" type="Node" parent="Aircraft" unique_id=1536724135]
+script = ExtResource("6_f1kuo")
 UINode = NodePath("../../Interface/UIFuelLevel")
+metadata/_custom_type_script = "uid://8vltlnxi8epo"
 
-[node name="Engine" parent="Aircraft" instance=ExtResource("11")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.45058e-08, 0, 0)
+[node name="AircraftModule_Engine" type="Node3D" parent="Aircraft" unique_id=1591586985]
+script = ExtResource("7_w8kwp")
+EngineSoundLoop = ExtResource("9_loyvw")
+EngineSoundStart = ExtResource("10_ls6y8")
 UINode = NodePath("../../Interface/UIEnginePower")
-ProcessPhysics = true
+metadata/_custom_type_script = "uid://chmffgy12r3yc"
 
-[node name="Steering" parent="Aircraft" instance=ExtResource("13")]
+[node name="AircraftModule_Steering" type="Node" parent="Aircraft" unique_id=1508165189]
+script = ExtResource("8_g68u7")
+metadata/_custom_type_script = "uid://bc0rbo7jryq7a"
 
-[node name="Flaps" parent="Aircraft" instance=ExtResource("24")]
+[node name="AircraftModule_Flaps" type="Node" parent="Aircraft" unique_id=889004558]
+script = ExtResource("9_d3bmf")
 UINode = NodePath("../../Interface/UIFlaps")
 FlapSoundLoop = ExtResource("27")
+metadata/_custom_type_script = "uid://he07kk30w3dq"
 
-[node name="LandingGear" parent="Aircraft" instance=ExtResource("16")]
+[node name="AircraftModule_LandingGear" type="Node3D" parent="Aircraft" unique_id=1072401931]
+script = ExtResource("10_00p5e")
 GearCollisionShape = NodePath("../LandingGearCollisionShape")
 InitialState = 1
 DeploySound = ExtResource("2")
 StowSound = ExtResource("3")
 UINode = NodePath("../../Interface/UILandingGear")
+metadata/_custom_type_script = "uid://0y17il2ynath"
 
-[node name="ControlEngine" parent="Aircraft" instance=ExtResource("8")]
+[node name="AircraftModule_ControlEngine" type="Node" parent="Aircraft" unique_id=1062714812]
+script = ExtResource("11_loyvw")
+metadata/_custom_type_script = "uid://tar6fa1l3meh"
 
-[node name="ControlSteering" parent="Aircraft" instance=ExtResource("6")]
+[node name="AircraftModule_ControlLandingGear" type="Node" parent="Aircraft" unique_id=955348704]
+script = ExtResource("13_irqbj")
+metadata/_custom_type_script = "uid://k7mh7rsgj3ty"
 
-[node name="ControlLandingGear" parent="Aircraft" instance=ExtResource("17")]
+[node name="AircraftModule_ControlFlaps" type="Node" parent="Aircraft" unique_id=1602177877]
+script = ExtResource("14_awyo3")
+metadata/_custom_type_script = "uid://om06yw3lak6c"
 
-[node name="ControlFlaps" parent="Aircraft" instance=ExtResource("18")]
-
-[node name="InstrumentAttitude" parent="Aircraft" instance=ExtResource("20")]
+[node name="AircraftModule_InstrumentAttitude" type="Node" parent="Aircraft" unique_id=738649800]
+script = ExtResource("15_krghr")
 UINode = NodePath("../../Interface/UIAttitude")
+metadata/_custom_type_script = "uid://biximbfwv38a5"
 
-[node name="CameraTripod" parent="." instance=ExtResource("12")]
+[node name="AircraftModule_ControlSteering" type="Node" parent="Aircraft" unique_id=1649390613]
+script = ExtResource("12_ls6y8")
+metadata/_custom_type_script = "uid://dqfd1gu1lnq41"
+
+[node name="CameraTripod" parent="." unique_id=926087640 instance=ExtResource("12")]
 TargetNode = NodePath("../Aircraft")
 
-[node name="Scenario" type="Node3D" parent="."]
+[node name="Scenario" type="Node3D" parent="." unique_id=1014150109]
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Scenario"]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Scenario" unique_id=471978622]
 transform = Transform3D(-1, 5.01437e-08, -7.16125e-08, 0, 0.819152, 0.573577, 8.74228e-08, 0.573577, -0.819152, 0, 124.741, 0)
 light_energy = 0.2
 shadow_enabled = true
 directional_shadow_max_distance = 200.0
 
-[node name="Floor" type="MeshInstance3D" parent="Scenario"]
+[node name="Floor" type="MeshInstance3D" parent="Scenario" unique_id=522721589]
 material_override = SubResource("StandardMaterial3D_ldf4x")
 mesh = SubResource("1")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Scenario/Floor"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Scenario/Floor" unique_id=1103754587]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Floor/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Floor/StaticBody3D" unique_id=320840045]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
 shape = SubResource("3")
 
-[node name="Wall1" type="MeshInstance3D" parent="Scenario"]
+[node name="Wall1" type="MeshInstance3D" parent="Scenario" unique_id=472360347]
 transform = Transform3D(1, 0, 0, 0, 0.866025, -0.5, 0, 0.5, 0.866025, 0, 160, -597)
 mesh = SubResource("1")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Scenario/Wall1"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Scenario/Wall1" unique_id=678030597]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Wall1/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Wall1/StaticBody3D" unique_id=744106540]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
 shape = SubResource("3")
 
-[node name="Wall2" type="MeshInstance3D" parent="Scenario"]
+[node name="Wall2" type="MeshInstance3D" parent="Scenario" unique_id=1447048814]
 transform = Transform3D(-1, -4.37114e-08, -7.57103e-08, 0, 0.866025, -0.5, 8.74228e-08, -0.5, -0.866025, 0, 160, 597)
 mesh = SubResource("1")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Scenario/Wall2"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Scenario/Wall2" unique_id=1549949300]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Wall2/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Wall2/StaticBody3D" unique_id=886600199]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
 shape = SubResource("3")
 
-[node name="Wall3" type="MeshInstance3D" parent="Scenario"]
+[node name="Wall3" type="MeshInstance3D" parent="Scenario" unique_id=2145739126]
 transform = Transform3D(-4.37114e-08, 0.5, 0.866025, 0, 0.866025, -0.5, -1, -2.18557e-08, -3.78552e-08, -597, 160, 0)
 mesh = SubResource("1")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Scenario/Wall3"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Scenario/Wall3" unique_id=1720287833]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Wall3/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Wall3/StaticBody3D" unique_id=1423659522]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
 shape = SubResource("3")
 
-[node name="Wall4" type="MeshInstance3D" parent="Scenario"]
+[node name="Wall4" type="MeshInstance3D" parent="Scenario" unique_id=1568597869]
 transform = Transform3D(-4.37114e-08, -0.5, -0.866025, 0, 0.866025, -0.5, 1, -2.18557e-08, -3.78552e-08, 597, 160, 0)
 mesh = SubResource("1")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Scenario/Wall4"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Scenario/Wall4" unique_id=1643753683]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Wall4/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Wall4/StaticBody3D" unique_id=1463707918]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
 shape = SubResource("3")
 
-[node name="Houseblock" type="Node3D" parent="Scenario"]
+[node name="Houseblock" type="Node3D" parent="Scenario" unique_id=766833240]
 
-[node name="House1" type="StaticBody3D" parent="Scenario/Houseblock"]
+[node name="House1" type="StaticBody3D" parent="Scenario/Houseblock" unique_id=742036363]
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock/House1"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock/House1" unique_id=1607977029]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 material_override = SubResource("StandardMaterial3D_ggaxk")
 mesh = SubResource("10")
 skeleton = NodePath("../../..")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock/House1"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock/House1" unique_id=915997040]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock/House1"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock/House1" unique_id=2043562478]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 material_override = SubResource("StandardMaterial3D_cnded")
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock/House1"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock/House1" unique_id=275675299]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House5" type="StaticBody3D" parent="Scenario/Houseblock"]
+[node name="House5" type="StaticBody3D" parent="Scenario/Houseblock" unique_id=1643341444]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.2372, 0, -5.54142)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock/House5"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock/House5" unique_id=222236630]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 material_override = SubResource("StandardMaterial3D_ilvfk")
 mesh = SubResource("10")
 skeleton = NodePath("../../..")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock/House5"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock/House5" unique_id=1785927869]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock/House5"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock/House5" unique_id=1114321830]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 material_override = SubResource("StandardMaterial3D_cnded")
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock/House5"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock/House5" unique_id=1751740519]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House2" type="StaticBody3D" parent="Scenario/Houseblock"]
+[node name="House2" type="StaticBody3D" parent="Scenario/Houseblock" unique_id=1046353062]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8.0455)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock/House2"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock/House2" unique_id=1450785351]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 material_override = SubResource("StandardMaterial3D_2b8lc")
 mesh = SubResource("10")
 skeleton = NodePath("../../..")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock/House2"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock/House2" unique_id=665876212]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock/House2"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock/House2" unique_id=1670572148]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 material_override = SubResource("StandardMaterial3D_cnded")
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock/House2"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock/House2" unique_id=333515920]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House3" type="StaticBody3D" parent="Scenario/Houseblock"]
+[node name="House3" type="StaticBody3D" parent="Scenario/Houseblock" unique_id=1432235186]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 2.26552, 0, -10.2473)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock/House3"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock/House3" unique_id=822685117]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 material_override = SubResource("StandardMaterial3D_mgkcv")
 mesh = SubResource("10")
 skeleton = NodePath("../../..")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock/House3"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock/House3" unique_id=1506969471]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock/House3"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock/House3" unique_id=429036563]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 material_override = SubResource("StandardMaterial3D_cnded")
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock/House3"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock/House3" unique_id=1135522533]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House4" type="StaticBody3D" parent="Scenario/Houseblock"]
+[node name="House4" type="StaticBody3D" parent="Scenario/Houseblock" unique_id=1427681368]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 14.0725, 0, 5.81823)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock/House4"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock/House4" unique_id=34104976]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 material_override = SubResource("StandardMaterial3D_re1rg")
 mesh = SubResource("10")
 skeleton = NodePath("../../..")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock/House4"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock/House4" unique_id=1732473436]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock/House4"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock/House4" unique_id=372809626]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 material_override = SubResource("StandardMaterial3D_cnded")
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock/House4"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock/House4" unique_id=1068281795]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="Houseblock2" type="Node3D" parent="Scenario"]
+[node name="Houseblock2" type="Node3D" parent="Scenario" unique_id=1642145047]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.0274, 0, 38.3552)
 
-[node name="House1" type="StaticBody3D" parent="Scenario/Houseblock2"]
+[node name="House1" type="StaticBody3D" parent="Scenario/Houseblock2" unique_id=1724806149]
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock2/House1"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock2/House1" unique_id=1460508489]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 material_override = SubResource("StandardMaterial3D_n34sh")
 mesh = SubResource("10")
 skeleton = NodePath("../../..")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock2/House1"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock2/House1" unique_id=1213461238]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock2/House1"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock2/House1" unique_id=1326887381]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 material_override = SubResource("StandardMaterial3D_cnded")
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock2/House1"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock2/House1" unique_id=816540009]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House5" type="StaticBody3D" parent="Scenario/Houseblock2"]
+[node name="House5" type="StaticBody3D" parent="Scenario/Houseblock2" unique_id=2025355345]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.2372, 0, -5.54142)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock2/House5"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock2/House5" unique_id=283765112]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 material_override = SubResource("StandardMaterial3D_xdst2")
 mesh = SubResource("10")
 skeleton = NodePath("../../..")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock2/House5"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock2/House5" unique_id=1643508676]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock2/House5"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock2/House5" unique_id=109250953]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 material_override = SubResource("StandardMaterial3D_cnded")
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock2/House5"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock2/House5" unique_id=971948498]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House2" type="StaticBody3D" parent="Scenario/Houseblock2"]
+[node name="House2" type="StaticBody3D" parent="Scenario/Houseblock2" unique_id=83791176]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 8.0455)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock2/House2"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock2/House2" unique_id=1236450458]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 material_override = SubResource("StandardMaterial3D_dwntw")
 mesh = SubResource("10")
 skeleton = NodePath("../../..")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock2/House2"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock2/House2" unique_id=566695634]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock2/House2"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock2/House2" unique_id=351206758]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 material_override = SubResource("StandardMaterial3D_cnded")
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock2/House2"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock2/House2" unique_id=111329624]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House3" type="StaticBody3D" parent="Scenario/Houseblock2"]
+[node name="House3" type="StaticBody3D" parent="Scenario/Houseblock2" unique_id=914346599]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 2.26552, 0, -10.2473)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock2/House3"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock2/House3" unique_id=1710338690]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 material_override = SubResource("StandardMaterial3D_urqcn")
 mesh = SubResource("10")
 skeleton = NodePath("../../..")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock2/House3"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock2/House3" unique_id=1074034849]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock2/House3"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock2/House3" unique_id=1386652712]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 material_override = SubResource("StandardMaterial3D_cnded")
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock2/House3"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock2/House3" unique_id=1418546642]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House4" type="StaticBody3D" parent="Scenario/Houseblock2"]
+[node name="House4" type="StaticBody3D" parent="Scenario/Houseblock2" unique_id=1024607114]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 14.0725, 0, 5.81823)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock2/House4"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/Houseblock2/House4" unique_id=1339162547]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 material_override = SubResource("StandardMaterial3D_vj7ux")
 mesh = SubResource("10")
 skeleton = NodePath("../../..")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock2/House4"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Houseblock2/House4" unique_id=569034516]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock2/House4"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Houseblock2/House4" unique_id=16609991]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 material_override = SubResource("StandardMaterial3D_cnded")
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock2/House4"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/Houseblock2/House4" unique_id=81329668]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="Building" type="StaticBody3D" parent="Scenario"]
+[node name="Building" type="StaticBody3D" parent="Scenario" unique_id=1398131638]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.58694, 0, 25.479)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Building"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Building" unique_id=800776942]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 material_override = SubResource("StandardMaterial3D_3a1o2")
 mesh = SubResource("15")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Building"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Building" unique_id=939391492]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 shape = SubResource("16")
 
-[node name="Building3" type="StaticBody3D" parent="Scenario"]
+[node name="Building3" type="StaticBody3D" parent="Scenario" unique_id=2121682847]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -38.7894, 0, -10.2142)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Building3"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Building3" unique_id=2010148634]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 material_override = SubResource("StandardMaterial3D_wgruu")
 mesh = SubResource("15")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Building3"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Building3" unique_id=1490440469]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 shape = SubResource("16")
 
-[node name="Building2" type="StaticBody3D" parent="Scenario"]
+[node name="Building2" type="StaticBody3D" parent="Scenario" unique_id=540695213]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.0237, 0, 6.84215)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Building2"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/Building2" unique_id=1825587579]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 material_override = SubResource("StandardMaterial3D_mc13v")
 mesh = SubResource("15")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Building2"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/Building2" unique_id=797170899]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 shape = SubResource("16")
 
-[node name="LargeBuilding" type="StaticBody3D" parent="Scenario"]
+[node name="LargeBuilding" type="StaticBody3D" parent="Scenario" unique_id=294393528]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -45.3462, 0, 6.84215)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/LargeBuilding"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Scenario/LargeBuilding" unique_id=1823134931]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 14.8427, 0)
 material_override = SubResource("StandardMaterial3D_drtov")
 mesh = SubResource("17")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/LargeBuilding"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Scenario/LargeBuilding" unique_id=481778471]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 14.8427, 0)
 shape = SubResource("18")
 
-[node name="Runway" type="MeshInstance3D" parent="."]
+[node name="Runway" type="MeshInstance3D" parent="." unique_id=1479982955]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -216.931)
 mesh = SubResource("21")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Runway"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Runway" unique_id=1744595800]
 physics_material_override = SubResource("PhysicsMaterial_c3uvg")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Runway/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Runway/StaticBody3D" unique_id=1570241497]
 shape = SubResource("23")
 
-[node name="FuelArea" type="Area3D" parent="."]
+[node name="FuelArea" type="Area3D" parent="." unique_id=732911807]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -217.504)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="FuelArea"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="FuelArea" unique_id=1983414662]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.24536, 0.462433)
 shape = SubResource("24")
 
-[node name="Interface" type="Control" parent="."]
+[node name="Interface" type="Control" parent="." unique_id=2092256736]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -616,7 +639,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="UIEnginePower" parent="Interface" instance=ExtResource("10")]
+[node name="UIEnginePower" parent="Interface" unique_id=49329149 instance=ExtResource("10")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -627,7 +650,7 @@ offset_right = 74.0
 offset_bottom = -10.0
 grow_vertical = 0
 
-[node name="UIFuelLevel" parent="Interface" instance=ExtResource("5")]
+[node name="UIFuelLevel" parent="Interface" unique_id=1486652307 instance=ExtResource("5")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -638,7 +661,7 @@ offset_right = 145.0
 offset_bottom = -11.0
 grow_vertical = 0
 
-[node name="UILandingGear" parent="Interface" instance=ExtResource("25")]
+[node name="UILandingGear" parent="Interface" unique_id=53168877 instance=ExtResource("25")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -649,7 +672,7 @@ offset_right = 263.0
 offset_bottom = -11.0
 grow_vertical = 0
 
-[node name="UIFlaps" parent="Interface" instance=ExtResource("23")]
+[node name="UIFlaps" parent="Interface" unique_id=1813346195 instance=ExtResource("23")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -660,7 +683,7 @@ offset_right = 382.0
 offset_bottom = -11.0
 grow_vertical = 0
 
-[node name="UIAttitude" parent="Interface" instance=ExtResource("26")]
+[node name="UIAttitude" parent="Interface" unique_id=442327580 instance=ExtResource("26")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -671,7 +694,7 @@ offset_right = 611.0
 offset_bottom = -11.0
 grow_vertical = 0
 
-[node name="UIAltSpeed" parent="Interface" instance=ExtResource("22")]
+[node name="UIAltSpeed" parent="Interface" unique_id=1329162249 instance=ExtResource("22")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -681,9 +704,8 @@ offset_top = -139.0
 offset_right = 785.0
 offset_bottom = -11.0
 grow_vertical = 0
-AircraftNode = NodePath("../../Aircraft")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="Interface"]
+[node name="RichTextLabel" type="RichTextLabel" parent="Interface" unique_id=958699822]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -708,7 +730,7 @@ Q,E - Rudder left/right (yaw)
 G,B - Flaps up/down
 J,M - Landing gear up/down"
 
-[node name="Hint" type="Label" parent="Interface"]
+[node name="Hint" type="Label" parent="Interface" unique_id=538517930]
 layout_mode = 0
 anchor_top = 1.0
 anchor_bottom = 1.0
@@ -718,7 +740,7 @@ offset_right = 217.0
 offset_bottom = -160.0
 text = "Park on runway to refuel tank"
 
-[node name="BtnBack" type="Button" parent="Interface"]
+[node name="BtnBack" type="Button" parent="Interface" unique_id=156187984]
 layout_mode = 0
 offset_left = 4.0
 offset_top = 4.0
