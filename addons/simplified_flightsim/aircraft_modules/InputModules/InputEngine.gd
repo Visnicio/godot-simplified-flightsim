@@ -14,8 +14,8 @@
 # ControlSteering.gd -> shows an example of input handling via input map from the Godot project
 #   settings (which is probably what you should do for a regular game)
 
-extends AircraftModule
-class_name AircraftModule_ControlEngine
+extends AircraftInputModule
+class_name AircraftModule_InputEngine
 
 
 
@@ -25,21 +25,21 @@ class_name AircraftModule_ControlEngine
 # duplicate control for "right")
 @export var RestrictEngineToTag: bool = false
 @export var SearchTag: String = ""
-@export var ControlActive: bool = true
 
-@export var KeyStart: KeyScancodes = KeyScancodes.KEY_P
-@export var KeyStop: KeyScancodes = KeyScancodes.KEY_O
-@export var KeyUp: KeyScancodes = KeyScancodes.KEY_F
-@export var KeyDown: KeyScancodes = KeyScancodes.KEY_V
-@export var KeyMax: KeyScancodes = KeyScancodes.KEY_3
-@export var KeyMid: KeyScancodes = KeyScancodes.KEY_2
-@export var KeyMin: KeyScancodes = KeyScancodes.KEY_1
+@export var KeyStart: Key = Key.KEY_P
+@export var KeyStop: Key = Key.KEY_O
+@export var KeyUp: Key = Key.KEY_F
+@export var KeyDown: Key = Key.KEY_V
+@export var KeyMax: Key = Key.KEY_3
+@export var KeyMid: Key = Key.KEY_2
+@export var KeyMin: Key = Key.KEY_1
 
 var engine_modules = []
 
 
-func _ready():
-	ReceiveInput = true
+# removed because it removed the intended use of Export, if I set it to false on export it would still receive input because of this
+#func _ready():
+	#ReceiveInput = true
 	
 func setup(aircraft_node):
 	aircraft = aircraft_node
@@ -50,9 +50,6 @@ func setup(aircraft_node):
 	print("engines found: %s" % str(engine_modules))
 
 func receive_input(event):
-	if not ControlActive:
-		return
-	
 	if (event is InputEventKey) and (not event.echo):
 		if event.pressed:
 			match event.keycode:

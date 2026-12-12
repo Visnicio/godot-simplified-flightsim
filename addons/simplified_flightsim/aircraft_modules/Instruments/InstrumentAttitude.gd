@@ -20,9 +20,10 @@ var current_longitude = 0.0
 
 func _ready():
 	if ui_node:
+		# VINI - connect("update_interface", Callable(ui_node, "_on_update_interface"))
+		# VINI - this shouldnt be here, the UI node should connect to this signal, this is making the module be aware of listeners, bad coupling
 		connect("update_interface", Callable(ui_node, "update_interface"))
 	
-	ProcessPhysics = true
 
 func setup(aircraft_node):
 	aircraft = aircraft_node

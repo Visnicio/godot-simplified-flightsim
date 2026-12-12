@@ -24,7 +24,7 @@ func _ready():
 func setup(aircraft_node):
 	aircraft = aircraft_node
 	request_update_interface()
-
+	
 # ----------------------------------------------------------------------------
 
 

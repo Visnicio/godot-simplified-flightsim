@@ -4,6 +4,10 @@ extends Node3D
 var template_explosion = preload("res://example/scenes/Explosion/Explosion.tscn")
 
 @onready var aircraft = get_node("Aircraft")
+@onready var aircraft_module_engine: AircraftModule_Engine = $Aircraft/AircraftModule_Engine
+@onready var aircraft_module_steering: AircraftModule_Steering = $Aircraft/AircraftModule_Steering
+@onready var aircraft_module_flaps: AircraftModule_Flaps = $Aircraft/AircraftModule_Flaps
+@onready var aircraft_module_landing_gear: AircraftModule_LandingGear = $Aircraft/AircraftModule_LandingGear
 
 var is_reloading_fuel = false
 
@@ -12,10 +16,10 @@ func _ready():
 	aircraft.connect("parked", Callable(self, "_on_Aircraft_parked"))
 	aircraft.connect("moved", Callable(self, "_on_Aircraft_moved"))
 	
-	$Aircraft/Engine.connect("update_interface", Callable($Aircraft/Model/MovingParts/Engine, "_on_Engine_update_interface"))
-	$Aircraft/Steering.connect("update_interface", Callable($Aircraft/Model/MovingParts/Steering, "_on_Steering_update_interface"))
-	$Aircraft/Flaps.connect("update_interface", Callable($Aircraft/Model/MovingParts/Flaps, "_on_Flaps_update_interface"))
-	$Aircraft/LandingGear.connect("update_interface", Callable($Aircraft/Model/MovingParts/LandingGear, "_on_LandingGear_update_interface"))
+	aircraft_module_engine.connect("update_interface", Callable($Aircraft/Model/MovingParts/Engine, "_on_Engine_update_interface"))
+	aircraft_module_steering.connect("update_interface", Callable($Aircraft/Model/MovingParts/Steering, "_on_Steering_update_interface"))
+	aircraft_module_flaps.connect("update_interface", Callable($Aircraft/Model/MovingParts/Flaps, "_on_Flaps_update_interface"))
+	aircraft_module_landing_gear.connect("update_interface", Callable($Aircraft/Model/MovingParts/LandingGear, "_on_LandingGear_update_interface"))
 
 
 

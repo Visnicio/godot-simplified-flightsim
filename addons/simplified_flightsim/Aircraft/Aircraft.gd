@@ -2,6 +2,11 @@
 class_name Aircraft
 extends RigidBody3D
 
+enum EnergyType {
+	FUEL,
+	BATTERY
+}
+
 signal crashed(impact_velocity)
 signal parked
 signal moved
@@ -136,8 +141,9 @@ func setup():
 
 func _unhandled_input(event):
 	for module in modules:
-		if module.ReceiveInput:
-			module.receive_input(event)
+		if module is AircraftInputModule:
+			if module.ReceiveInput:
+				module.receive_input(event)
 
 func _physics_process(delta):
 	if not world_ref:
@@ -496,10 +502,3 @@ func land(landing_velocity: float, impact_velocity: float):
 
 func crash(impact_velocity: float):
 	emit_signal("crashed", impact_velocity)
-
-
-
-
-
-
-

@@ -1,34 +1,35 @@
-[gd_scene load_steps=64 format=4 uid="uid://n2mto6nhnxjp"]
+[gd_scene format=4 uid="uid://n2mto6nhnxjp"]
 
-[ext_resource type="PackedScene" uid="uid://147lejnm7i1t" path="res://addons/simplified_flightsim/aircraft_modules/Engine/Engine.tscn" id="1"]
-[ext_resource type="PackedScene" uid="uid://d0mgf4yjnwxgl" path="res://addons/simplified_flightsim/Aircraft/Aircraft.tscn" id="2"]
-[ext_resource type="PackedScene" uid="uid://b6eilqbs23fkx" path="res://addons/simplified_flightsim/aircraft_modules/Steering/Steering.tscn" id="3"]
-[ext_resource type="PackedScene" uid="uid://cch7hkd4w4ljm" path="res://addons/simplified_flightsim/aircraft_modules/Flaps/Flaps.tscn" id="4"]
+[ext_resource type="Script" uid="uid://crwdnos6pjkwr" path="res://addons/simplified_flightsim/Aircraft/Aircraft.gd" id="2_4tmss"]
 [ext_resource type="PackedScene" uid="uid://bu2hixfhu8ndm" path="res://example/ui/UIEnginePower/UIEnginePower.tscn" id="5"]
 [ext_resource type="PackedScene" uid="uid://dsel16gi76dnm" path="res://example/ui/UIEnergyContainer/UIFuelLevel.tscn" id="6"]
-[ext_resource type="PackedScene" uid="uid://civhjhg0ygnyj" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlLandingGear.tscn" id="7"]
-[ext_resource type="PackedScene" uid="uid://dv78ai3rf4aco" path="res://addons/simplified_flightsim/aircraft_modules/EnergyContainer/EnergyContainer.tscn" id="8"]
+[ext_resource type="Script" uid="uid://8vltlnxi8epo" path="res://addons/simplified_flightsim/aircraft_modules/EnergyContainer/EnergyContainer.gd" id="7_0roqe"]
+[ext_resource type="Script" uid="uid://chmffgy12r3yc" path="res://addons/simplified_flightsim/aircraft_modules/Engine/Engine.gd" id="8_0roqe"]
 [ext_resource type="PackedScene" uid="uid://c4dncgm8qjt7u" path="res://example/ui/UIFlaps/UIFlaps.tscn" id="9"]
+[ext_resource type="AudioStream" uid="uid://d113roojokjhb" path="res://example/sfx/aircraft_modules/engine/engine.ogg" id="9_57g4q"]
+[ext_resource type="Script" uid="uid://bc0rbo7jryq7a" path="res://addons/simplified_flightsim/aircraft_modules/Steering/Steering.gd" id="9_ngbra"]
 [ext_resource type="PackedScene" uid="uid://dhg4sb4ifrvh8" path="res://example/ui/UIAttitude/UIAttitude.tscn" id="10"]
+[ext_resource type="Script" uid="uid://he07kk30w3dq" path="res://addons/simplified_flightsim/aircraft_modules/Flaps/Flaps.gd" id="10_brymx"]
+[ext_resource type="AudioStream" uid="uid://bouv88p2spjty" path="res://example/sfx/aircraft_modules/engine/engine_start.wav" id="10_rs77i"]
 [ext_resource type="PackedScene" uid="uid://cmnn11bshth6g" path="res://example/ui/UITemperature/UITemperature.tscn" id="11"]
 [ext_resource type="PackedScene" uid="uid://dicyk1q07lr2f" path="res://example/scenes/Airplane/visuals/Steering/Steering.tscn" id="12"]
+[ext_resource type="Script" uid="uid://0y17il2ynath" path="res://addons/simplified_flightsim/aircraft_modules/LandingGear/LandingGear.gd" id="12_0sbua"]
 [ext_resource type="PackedScene" uid="uid://bgan3cw2iq6hy" path="res://example/scenes/Airplane/visuals/Flaps/Flaps.tscn" id="13"]
-[ext_resource type="PackedScene" uid="uid://c0dbjhw36fgwr" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlEngine.tscn" id="14"]
-[ext_resource type="PackedScene" uid="uid://d3mlb08vvkjde" path="res://addons/simplified_flightsim/aircraft_modules/LandingGear/LandingGear.tscn" id="15"]
+[ext_resource type="Script" uid="uid://tar6fa1l3meh" path="res://addons/simplified_flightsim/aircraft_modules/InputModules/InputEngine.gd" id="15_y1hkm"]
 [ext_resource type="PackedScene" uid="uid://b1g724kq6318l" path="res://example/scenes/CameraTripod/CameraTripod.tscn" id="16"]
-[ext_resource type="PackedScene" uid="uid://dup7ws0o8qt7u" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlSteering.tscn" id="17"]
+[ext_resource type="Script" uid="uid://c10yxf6hdy2ee" path="res://addons/simplified_flightsim/aircraft_modules/InputModules/InputEnergyContainer.gd" id="16_c4i0k"]
+[ext_resource type="Script" uid="uid://dqfd1gu1lnq41" path="res://addons/simplified_flightsim/aircraft_modules/InputModules/InputSteering.gd" id="17_6ul13"]
 [ext_resource type="PackedScene" uid="uid://bmut2y2xaqj6x" path="res://example/ui/UIAltSpeed/UIAltSpeed.tscn" id="18"]
+[ext_resource type="Script" uid="uid://k7mh7rsgj3ty" path="res://addons/simplified_flightsim/aircraft_modules/InputModules/InputLandingGear.gd" id="18_eeefa"]
 [ext_resource type="PackedScene" uid="uid://bpna5btnwpvpr" path="res://example/scenes/Airplane/visuals/Engine/Engine.tscn" id="19"]
-[ext_resource type="PackedScene" uid="uid://bgfjreuu07ff1" path="res://addons/simplified_flightsim/aircraft_modules/Instruments/InstrumentAttitude.tscn" id="20"]
+[ext_resource type="Script" uid="uid://biximbfwv38a5" path="res://addons/simplified_flightsim/aircraft_modules/Instruments/InstrumentAttitude.gd" id="19_gfn4m"]
 [ext_resource type="PackedScene" uid="uid://nhbm7re0glcb" path="res://example/scenes/Airplane/visuals/LandingGear/LandingGear.tscn" id="21"]
-[ext_resource type="PackedScene" uid="uid://c0g8yaf70ljy2" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlFlaps.tscn" id="22"]
 [ext_resource type="PackedScene" uid="uid://b8s77ar81hq22" path="res://example/ui/UILandingGear/UILandingGear.tscn" id="23"]
 [ext_resource type="Script" uid="uid://12nhax0j2jny" path="res://example/Example2_Complex.gd" id="24"]
 [ext_resource type="AudioStream" uid="uid://cvxa8h3yftguj" path="res://example/sfx/aircraft_modules/landing_gear/deploy.wav" id="25"]
 [ext_resource type="AudioStream" uid="uid://ch1k8klfyw0mq" path="res://example/sfx/aircraft_modules/landing_gear/stow.wav" id="26"]
 [ext_resource type="AudioStream" uid="uid://cqkqskpah2gx7" path="res://example/sfx/aircraft_modules/flaps/flap_loop.ogg" id="27"]
 [ext_resource type="Texture2D" uid="uid://d3w7kvckn8jf6" path="res://example/textures/faux_asphalt/ground_asphalt_synth_12.png" id="30"]
-[ext_resource type="PackedScene" uid="uid://6g2xfu4xv23s" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlEnergyContainer.tscn" id="31"]
 [ext_resource type="Texture2D" uid="uid://d3b3fuqwdgfvt" path="res://example/textures/battery.png" id="32"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0n3xg"]
@@ -160,545 +161,569 @@ billboard_mode = 2
 [sub_resource type="QuadMesh" id="28"]
 size = Vector2(10, 10)
 
-[node name="Example" type="Node3D"]
+[node name="Example" type="Node3D" unique_id=919493962]
 script = ExtResource("24")
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1285629867]
 environment = SubResource("Environment_4cv8w")
 
-[node name="Aircraft" parent="." instance=ExtResource("2")]
-transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 601.856, 768.579, 2558.93)
+[node name="Aircraft" type="RigidBody3D" parent="." unique_id=813131170]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 611.7771, 768.82367, 2567.9897)
 mass = 4.0
 center_of_mass_mode = 1
+script = ExtResource("2_4tmss")
 EnableTemperatureCalculations = true
+metadata/_custom_type_script = "uid://crwdnos6pjkwr"
 
-[node name="Model" type="Node3D" parent="Aircraft"]
+[node name="Model" type="Node3D" parent="Aircraft" unique_id=1531791501]
 
-[node name="StaticParts" type="Node3D" parent="Aircraft/Model"]
+[node name="StaticParts" type="Node3D" parent="Aircraft/Model" unique_id=1220975698]
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=567464308]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, -1.01929)
 mesh = SubResource("4")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance2" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance2" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=828152398]
 transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 0, 1.33447)
 mesh = SubResource("5")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance3" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance3" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=919635220]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.292487, -0.559304)
 mesh = SubResource("6")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance4" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance4" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=153287010]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0388618, 2.33686)
 mesh = SubResource("7")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance5" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance5" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=519461635]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.591909, 2.33686)
 mesh = SubResource("8")
 skeleton = NodePath("../..")
 
-[node name="MeshInstance6" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance6" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=1483230708]
 transform = Transform3D(1, -8.74228e-08, 8.74228e-08, 8.74228e-08, -4.37114e-08, -1, 8.74228e-08, 1, -4.37114e-08, -3.5, -0.057, -1.24411)
 mesh = SubResource("25")
 
-[node name="MeshInstance7" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance7" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=189787644]
 transform = Transform3D(1, -8.74228e-08, 8.74228e-08, 8.74228e-08, -4.37114e-08, -1, 8.74228e-08, 1, -4.37114e-08, -2.5, -0.057, -1.24411)
 mesh = SubResource("25")
 
-[node name="MeshInstance8" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance8" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=1942677871]
 transform = Transform3D(1, -8.74228e-08, 8.74228e-08, 8.74228e-08, -4.37114e-08, -1, 8.74228e-08, 1, -4.37114e-08, 2.5, -0.057, -1.24411)
 mesh = SubResource("25")
 
-[node name="MeshInstance9" type="MeshInstance3D" parent="Aircraft/Model/StaticParts"]
+[node name="MeshInstance9" type="MeshInstance3D" parent="Aircraft/Model/StaticParts" unique_id=354836642]
 transform = Transform3D(1, -8.74228e-08, 8.74228e-08, 8.74228e-08, -4.37114e-08, -1, 8.74228e-08, 1, -4.37114e-08, 3.5, -0.057, -1.24411)
 mesh = SubResource("25")
 
-[node name="MovingParts" type="Node3D" parent="Aircraft/Model"]
+[node name="MovingParts" type="Node3D" parent="Aircraft/Model" unique_id=1617848572]
 
-[node name="EngineL1" parent="Aircraft/Model/MovingParts" instance=ExtResource("19")]
+[node name="EngineL1" parent="Aircraft/Model/MovingParts" unique_id=1947594632 instance=ExtResource("19")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, -0.0650146, -0.727356)
 
-[node name="EngineL2" parent="Aircraft/Model/MovingParts" instance=ExtResource("19")]
+[node name="EngineL2" parent="Aircraft/Model/MovingParts" unique_id=131415038 instance=ExtResource("19")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, -0.0650146, -0.727356)
 
-[node name="EngineR1" parent="Aircraft/Model/MovingParts" instance=ExtResource("19")]
+[node name="EngineR1" parent="Aircraft/Model/MovingParts" unique_id=2005192441 instance=ExtResource("19")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, -0.0650146, -0.727356)
 
-[node name="EngineR2" parent="Aircraft/Model/MovingParts" instance=ExtResource("19")]
+[node name="EngineR2" parent="Aircraft/Model/MovingParts" unique_id=91652151 instance=ExtResource("19")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, -0.0650146, -0.727356)
 
-[node name="Steering" parent="Aircraft/Model/MovingParts" instance=ExtResource("12")]
+[node name="Steering" parent="Aircraft/Model/MovingParts" unique_id=1157657121 instance=ExtResource("12")]
 
-[node name="LandingGear" parent="Aircraft/Model/MovingParts" instance=ExtResource("21")]
+[node name="LandingGear" parent="Aircraft/Model/MovingParts" unique_id=1193646201 instance=ExtResource("21")]
 
-[node name="Flaps" parent="Aircraft/Model/MovingParts" instance=ExtResource("13")]
+[node name="Flaps" parent="Aircraft/Model/MovingParts" unique_id=475342292 instance=ExtResource("13")]
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Aircraft"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Aircraft" unique_id=445863239]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.015686, 0)
 shape = SubResource("9")
 
-[node name="LandingGearCollisionShape" type="CollisionShape3D" parent="Aircraft"]
+[node name="LandingGearCollisionShape" type="CollisionShape3D" parent="Aircraft" unique_id=1347458959]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.93728e-08, -0.872238, -0.564758)
 shape = SubResource("19")
 
-[node name="EnergyContainerFuel1" parent="Aircraft" instance=ExtResource("8")]
+[node name="EnergyContainerFuel1" type="Node" parent="Aircraft" unique_id=1791444173]
+script = ExtResource("7_0roqe")
 MaxCapacity = 300.0
 UINode = NodePath("../../Interface/UIFuelLevel1")
 ModuleTags = ["1"]
+metadata/_custom_type_script = "uid://8vltlnxi8epo"
 
-[node name="EnergyContainerFuel2" parent="Aircraft" instance=ExtResource("8")]
+[node name="EnergyContainerFuel2" type="Node" parent="Aircraft" unique_id=1768455735]
+script = ExtResource("7_0roqe")
 MaxCapacity = 300.0
 UINode = NodePath("../../Interface/UIFuelLevel2")
 ModuleTags = ["2"]
+metadata/_custom_type_script = "uid://8vltlnxi8epo"
 
-[node name="EnergyContainerFuel3" parent="Aircraft" instance=ExtResource("8")]
+[node name="EnergyContainerFuel3" type="Node" parent="Aircraft" unique_id=813899483]
+script = ExtResource("7_0roqe")
 MaxCapacity = 300.0
 UINode = NodePath("../../Interface/UIFuelLevel3")
 ModuleTags = ["3"]
+metadata/_custom_type_script = "uid://8vltlnxi8epo"
 
-[node name="EnergyContainerBattery" parent="Aircraft" instance=ExtResource("8")]
+[node name="EnergyContainerBattery" type="Node" parent="Aircraft" unique_id=845973484]
+script = ExtResource("7_0roqe")
 MaxCapacity = 500.0
 UINode = NodePath("../../Interface/UIBattery")
 EnergyType = "battery"
+metadata/_custom_type_script = "uid://8vltlnxi8epo"
 
-[node name="EngineL1" parent="Aircraft" instance=ExtResource("1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.5, 0, 0)
+[node name="EngineL1" type="Node3D" parent="Aircraft" unique_id=1197195121]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3940384, 0, 0)
+script = ExtResource("8_0roqe")
+EngineSoundLoop = ExtResource("9_57g4q")
+EngineSoundStart = ExtResource("10_rs77i")
 UINode = NodePath("../../Interface/UIEnginePowerL1")
-ProcessPhysics = true
 ModuleTags = ["left", "L1"]
+metadata/_custom_type_script = "uid://chmffgy12r3yc"
 
-[node name="EngineL2" parent="Aircraft" instance=ExtResource("1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, 0)
+[node name="EngineL2" type="Node3D" parent="Aircraft" unique_id=1059037775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4182298, 0, 0)
+script = ExtResource("8_0roqe")
+EngineSoundLoop = ExtResource("9_57g4q")
+EngineSoundStart = ExtResource("10_rs77i")
 UINode = NodePath("../../Interface/UIEnginePowerL2")
-ProcessPhysics = true
 ModuleTags = ["left", "L2"]
+metadata/_custom_type_script = "uid://chmffgy12r3yc"
 
-[node name="EngineR2" parent="Aircraft" instance=ExtResource("1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, 0, 0)
-UINode = NodePath("../../Interface/UIEnginePowerR2")
-ProcessPhysics = true
-ModuleTags = ["right", "R2"]
-
-[node name="EngineR1" parent="Aircraft" instance=ExtResource("1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5, 0, 0)
+[node name="EngineR1" type="Node3D" parent="Aircraft" unique_id=352982890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5728436, 0, 0)
+script = ExtResource("8_0roqe")
+EngineSoundLoop = ExtResource("9_57g4q")
+EngineSoundStart = ExtResource("10_rs77i")
 UINode = NodePath("../../Interface/UIEnginePowerR1")
-ProcessPhysics = true
 ModuleTags = ["right", "R1"]
+metadata/_custom_type_script = "uid://chmffgy12r3yc"
 
-[node name="Steering" parent="Aircraft" instance=ExtResource("3")]
+[node name="EngineR2" type="Node3D" parent="Aircraft" unique_id=1232015287]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4986773, 0, 0)
+script = ExtResource("8_0roqe")
+EngineSoundLoop = ExtResource("9_57g4q")
+EngineSoundStart = ExtResource("10_rs77i")
+UINode = NodePath("../../Interface/UIEnginePowerR2")
+ModuleTags = ["right", "R2"]
+metadata/_custom_type_script = "uid://chmffgy12r3yc"
+
+[node name="Steering" type="Node" parent="Aircraft" unique_id=553528683]
+script = ExtResource("9_ngbra")
 PowerFactor = 3.0
 FuelRate = 0.5
 UsesEnergy = true
 EnergyType = "battery"
+metadata/_custom_type_script = "uid://bc0rbo7jryq7a"
 
-[node name="Flaps" parent="Aircraft" instance=ExtResource("4")]
+[node name="Flaps" type="Node" parent="Aircraft" unique_id=948747705]
+script = ExtResource("10_brymx")
 UINode = NodePath("../../Interface/UIFlaps")
 FlapSoundLoop = ExtResource("27")
+metadata/_custom_type_script = "uid://he07kk30w3dq"
 
-[node name="LandingGear" parent="Aircraft" instance=ExtResource("15")]
+[node name="LandingGear" type="Node3D" parent="Aircraft" unique_id=2067485028]
+script = ExtResource("12_0sbua")
 GearCollisionShape = NodePath("../LandingGearCollisionShape")
 InitialState = 1
 DeploySound = ExtResource("25")
 StowSound = ExtResource("26")
 UINode = NodePath("../../Interface/UILandingGear")
+metadata/_custom_type_script = "uid://0y17il2ynath"
 
-[node name="ControlEngineAll" parent="Aircraft" instance=ExtResource("14")]
-KeyUp = -1
-KeyDown = -1
+[node name="InputEngineAll" type="Node" parent="Aircraft" unique_id=449280749]
+script = ExtResource("15_y1hkm")
+ReceiveInput = true
+metadata/_custom_type_script = "uid://tar6fa1l3meh"
 
-[node name="ControlEngineL1" parent="Aircraft" instance=ExtResource("14")]
-RestrictEngineToTag = true
+[node name="InputEngineL1" type="Node" parent="Aircraft" unique_id=133622290]
+script = ExtResource("15_y1hkm")
 SearchTag = "L1"
-KeyStart = -1
-KeyStop = -1
-KeyUp = 52
-KeyDown = 82
-KeyMax = -1
-KeyMid = -1
-KeyMin = -1
+ReceiveInput = true
+metadata/_custom_type_script = "uid://tar6fa1l3meh"
 
-[node name="ControlEngineL2" parent="Aircraft" instance=ExtResource("14")]
-RestrictEngineToTag = true
+[node name="InputEngineL2" type="Node" parent="Aircraft" unique_id=1686775251]
+script = ExtResource("15_y1hkm")
 SearchTag = "L2"
-KeyStart = -1
-KeyStop = -1
-KeyUp = 53
-KeyDown = 84
-KeyMax = -1
-KeyMid = -1
-KeyMin = -1
+ReceiveInput = true
+metadata/_custom_type_script = "uid://tar6fa1l3meh"
 
-[node name="ControlEngineR2" parent="Aircraft" instance=ExtResource("14")]
-RestrictEngineToTag = true
-SearchTag = "R2"
-KeyStart = -1
-KeyStop = -1
-KeyUp = 54
-KeyDown = 89
-KeyMax = -1
-KeyMid = -1
-KeyMin = -1
-
-[node name="ControlEngineR1" parent="Aircraft" instance=ExtResource("14")]
-RestrictEngineToTag = true
+[node name="InputEngineR1" type="Node" parent="Aircraft" unique_id=940167573]
+script = ExtResource("15_y1hkm")
 SearchTag = "R1"
-KeyStart = -1
-KeyStop = -1
-KeyUp = 55
-KeyDown = 85
-KeyMax = -1
-KeyMid = -1
-KeyMin = -1
+ReceiveInput = true
+metadata/_custom_type_script = "uid://tar6fa1l3meh"
 
-[node name="ControlEnergyContainer1" parent="Aircraft" instance=ExtResource("31")]
+[node name="InputEngineR2" type="Node" parent="Aircraft" unique_id=1870393958]
+script = ExtResource("15_y1hkm")
+SearchTag = "R2"
+ReceiveInput = true
+metadata/_custom_type_script = "uid://tar6fa1l3meh"
+
+[node name="InputEnergyContainer1" type="Node" parent="Aircraft" unique_id=856712430]
+script = ExtResource("16_c4i0k")
 RestrictEnergyContainerToTag = true
 SearchTag = "1"
+ReceiveInput = true
+metadata/_custom_type_script = "uid://c10yxf6hdy2ee"
 
-[node name="ControlEnergyContainer2" parent="Aircraft" instance=ExtResource("31")]
+[node name="InputEnergyContainer2" type="Node" parent="Aircraft" unique_id=1072952562]
+script = ExtResource("16_c4i0k")
 RestrictEnergyContainerToTag = true
 SearchTag = "2"
 KeyToggle = 88
+ReceiveInput = true
+metadata/_custom_type_script = "uid://c10yxf6hdy2ee"
 
-[node name="ControlEnergyContainer3" parent="Aircraft" instance=ExtResource("31")]
+[node name="InputEnergyContainer3" type="Node" parent="Aircraft" unique_id=1452077124]
+script = ExtResource("16_c4i0k")
 RestrictEnergyContainerToTag = true
 SearchTag = "3"
 KeyToggle = 67
+ReceiveInput = true
+metadata/_custom_type_script = "uid://c10yxf6hdy2ee"
 
-[node name="ControlSteering" parent="Aircraft" instance=ExtResource("17")]
+[node name="InputSteering" type="Node" parent="Aircraft" unique_id=242056637]
+script = ExtResource("17_6ul13")
+ReceiveInput = true
+metadata/_custom_type_script = "uid://dqfd1gu1lnq41"
 
-[node name="ControlLandingGear" parent="Aircraft" instance=ExtResource("7")]
+[node name="InputLandingGear" type="Node" parent="Aircraft" unique_id=31441410]
+script = ExtResource("18_eeefa")
+ReceiveInput = true
+metadata/_custom_type_script = "uid://k7mh7rsgj3ty"
 
-[node name="ControlFlaps" parent="Aircraft" instance=ExtResource("22")]
-
-[node name="InstrumentAttitude" parent="Aircraft" instance=ExtResource("20")]
+[node name="InstrumentAttitude" type="Node" parent="Aircraft" unique_id=256178781]
+script = ExtResource("19_gfn4m")
 UINode = NodePath("../../Interface/UIAttitude")
+metadata/_custom_type_script = "uid://biximbfwv38a5"
 
-[node name="CameraTripod" parent="." instance=ExtResource("16")]
+[node name="CameraTripod" parent="." unique_id=415407600 instance=ExtResource("16")]
 TargetNode = NodePath("../Aircraft")
 
-[node name="Scenario" type="Node3D" parent="."]
+[node name="Scenario" type="Node3D" parent="." unique_id=989080225]
 
-[node name="DirectionalLight" type="DirectionalLight3D" parent="Scenario"]
+[node name="DirectionalLight" type="DirectionalLight3D" parent="Scenario" unique_id=687341177]
 transform = Transform3D(-1, 5.01437e-08, -7.16125e-08, 0, 0.819152, 0.573577, 8.74228e-08, 0.573577, -0.819152, 0, 124.741, 0)
 light_energy = 0.2
 shadow_enabled = true
 directional_shadow_max_distance = 200.0
 
-[node name="Landscape" type="MeshInstance3D" parent="Scenario"]
+[node name="Landscape" type="MeshInstance3D" parent="Scenario" unique_id=1144732095]
 transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0, 0)
 mesh = SubResource("1")
 skeleton = NodePath("")
 
-[node name="StaticBody" type="StaticBody3D" parent="Scenario/Landscape"]
+[node name="StaticBody" type="StaticBody3D" parent="Scenario/Landscape" unique_id=1536522051]
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/Landscape/StaticBody"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/Landscape/StaticBody" unique_id=813879975]
 visible = false
 shape = SubResource("34")
 
-[node name="City" type="Node3D" parent="Scenario"]
+[node name="City" type="Node3D" parent="Scenario" unique_id=1058142831]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -938.348, 403.605, -66.992)
 
-[node name="Houseblock" type="Node3D" parent="Scenario/City"]
+[node name="Houseblock" type="Node3D" parent="Scenario/City" unique_id=736713559]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.83923, 2.07648, 0)
 
-[node name="House1" type="StaticBody3D" parent="Scenario/City/Houseblock"]
+[node name="House1" type="StaticBody3D" parent="Scenario/City/Houseblock" unique_id=1867190827]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.322937, 0)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock/House1"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock/House1" unique_id=627655577]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 mesh = SubResource("10")
 skeleton = NodePath("../../../..")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock/House1"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock/House1" unique_id=2041992733]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock/House1"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock/House1" unique_id=1218898627]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock/House1"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock/House1" unique_id=1358837953]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House5" type="StaticBody3D" parent="Scenario/City/Houseblock"]
+[node name="House5" type="StaticBody3D" parent="Scenario/City/Houseblock" unique_id=1968709396]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.2372, 0.704987, -5.54142)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock/House5"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock/House5" unique_id=1523547284]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 mesh = SubResource("10")
 skeleton = NodePath("../../../..")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock/House5"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock/House5" unique_id=1425167094]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock/House5"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock/House5" unique_id=1652410735]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock/House5"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock/House5" unique_id=1729996308]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House2" type="StaticBody3D" parent="Scenario/City/Houseblock"]
+[node name="House2" type="StaticBody3D" parent="Scenario/City/Houseblock" unique_id=1959117207]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.718506, 8.0455)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock/House2"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock/House2" unique_id=430424919]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 mesh = SubResource("10")
 skeleton = NodePath("../../../..")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock/House2"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock/House2" unique_id=1970117724]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock/House2"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock/House2" unique_id=294286688]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock/House2"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock/House2" unique_id=1852917840]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House3" type="StaticBody3D" parent="Scenario/City/Houseblock"]
+[node name="House3" type="StaticBody3D" parent="Scenario/City/Houseblock" unique_id=111816351]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 2.2655, 0.593475, -10.2473)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock/House3"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock/House3" unique_id=126220488]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 mesh = SubResource("10")
 skeleton = NodePath("../../../..")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock/House3"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock/House3" unique_id=408131241]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock/House3"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock/House3" unique_id=701622775]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock/House3"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock/House3" unique_id=279323370]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House4" type="StaticBody3D" parent="Scenario/City/Houseblock"]
+[node name="House4" type="StaticBody3D" parent="Scenario/City/Houseblock" unique_id=510519571]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 14.0725, -0.614929, 5.81823)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock/House4"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock/House4" unique_id=1844423374]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 mesh = SubResource("10")
 skeleton = NodePath("../../../..")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock/House4"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock/House4" unique_id=988154770]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock/House4"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock/House4" unique_id=198964786]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock/House4"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock/House4" unique_id=219553315]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="Houseblock2" type="Node3D" parent="Scenario/City"]
+[node name="Houseblock2" type="Node3D" parent="Scenario/City" unique_id=865815897]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.0274, -0.747406, 38.3552)
 
-[node name="House1" type="StaticBody3D" parent="Scenario/City/Houseblock2"]
+[node name="House1" type="StaticBody3D" parent="Scenario/City/Houseblock2" unique_id=615691237]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.908325, 0)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House1"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House1" unique_id=1651904766]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 mesh = SubResource("10")
 skeleton = NodePath("../../../..")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House1"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House1" unique_id=1955502708]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House1"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House1" unique_id=551564315]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House1"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House1" unique_id=1220761733]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House5" type="StaticBody3D" parent="Scenario/City/Houseblock2"]
+[node name="House5" type="StaticBody3D" parent="Scenario/City/Houseblock2" unique_id=200653453]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.2372, 0.501312, -5.54142)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House5"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House5" unique_id=1162382701]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 mesh = SubResource("10")
 skeleton = NodePath("../../../..")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House5"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House5" unique_id=161141232]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House5"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House5" unique_id=2072461349]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House5"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House5" unique_id=1933651999]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House2" type="StaticBody3D" parent="Scenario/City/Houseblock2"]
+[node name="House2" type="StaticBody3D" parent="Scenario/City/Houseblock2" unique_id=518627916]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.81298, 8.0455)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House2"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House2" unique_id=1428188125]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 mesh = SubResource("10")
 skeleton = NodePath("../../../..")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House2"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House2" unique_id=76247679]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House2"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House2" unique_id=1449783158]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House2"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House2" unique_id=931095239]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House3" type="StaticBody3D" parent="Scenario/City/Houseblock2"]
+[node name="House3" type="StaticBody3D" parent="Scenario/City/Houseblock2" unique_id=635479621]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 2.2655, 0.338593, -10.2473)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House3"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House3" unique_id=1507142543]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 mesh = SubResource("10")
 skeleton = NodePath("../../../..")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House3"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House3" unique_id=693371734]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House3"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House3" unique_id=1188080150]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House3"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House3" unique_id=946819946]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="House4" type="StaticBody3D" parent="Scenario/City/Houseblock2"]
+[node name="House4" type="StaticBody3D" parent="Scenario/City/Houseblock2" unique_id=1052696126]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 14.0725, -0.864685, 5.81823)
 
-[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House4"]
+[node name="House1" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House4" unique_id=204774544]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 mesh = SubResource("10")
 skeleton = NodePath("../../../..")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House4"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House4" unique_id=1163086079]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
 shape = SubResource("11")
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House4"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Houseblock2/House4" unique_id=1752091044]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 mesh = SubResource("12")
 
-[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House4"]
+[node name="CollisionShape2" type="CollisionShape3D" parent="Scenario/City/Houseblock2/House4" unique_id=1107750083]
 transform = Transform3D(-4.37114e-08, 0, -1, 0, 1, 0, 1, 0, -4.37114e-08, 0, 4, 0)
 shape = SubResource("14")
 
-[node name="Building" type="StaticBody3D" parent="Scenario/City"]
+[node name="Building" type="StaticBody3D" parent="Scenario/City" unique_id=1138665152]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.5576, -3.2316, 25.479)
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Building"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Building" unique_id=1260864129]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 mesh = SubResource("15")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Building"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Building" unique_id=650310381]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 shape = SubResource("16")
 
-[node name="Building3" type="StaticBody3D" parent="Scenario/City"]
+[node name="Building3" type="StaticBody3D" parent="Scenario/City" unique_id=1146326039]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.9671, -1.06485, 4.10337)
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Building3"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Building3" unique_id=1624718065]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 mesh = SubResource("15")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Building3"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Building3" unique_id=893799076]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 shape = SubResource("16")
 
-[node name="Building2" type="StaticBody3D" parent="Scenario/City"]
+[node name="Building2" type="StaticBody3D" parent="Scenario/City" unique_id=1886298305]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.20514, -0.0688477, 6.84215)
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Building2"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/Building2" unique_id=1520788956]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 mesh = SubResource("15")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Building2"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/Building2" unique_id=1389270727]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 0)
 shape = SubResource("16")
 
-[node name="LargeBuilding" type="StaticBody3D" parent="Scenario/City"]
+[node name="LargeBuilding" type="StaticBody3D" parent="Scenario/City" unique_id=1252896377]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.3597, 0.556152, -17.181)
 
-[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/LargeBuilding"]
+[node name="MeshInstance" type="MeshInstance3D" parent="Scenario/City/LargeBuilding" unique_id=510990660]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 14.8427, 0)
 mesh = SubResource("17")
 
-[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/LargeBuilding"]
+[node name="CollisionShape" type="CollisionShape3D" parent="Scenario/City/LargeBuilding" unique_id=788580044]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 14.8427, 0)
 shape = SubResource("18")
 
-[node name="FuelArea" type="Area3D" parent="."]
+[node name="FuelArea" type="Area3D" parent="." unique_id=1161439552]
 transform = Transform3D(-0.707107, 0, -0.707107, 0, 1, 0, 0.707107, 0, -0.707107, 552.597, 766.688, 2509.51)
 
-[node name="CollisionShape" type="CollisionShape3D" parent="FuelArea"]
+[node name="CollisionShape" type="CollisionShape3D" parent="FuelArea" unique_id=1718348681]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.24536, 0.462433)
 shape = SubResource("24")
 
-[node name="Runway" type="MeshInstance3D" parent="FuelArea"]
+[node name="Runway" type="MeshInstance3D" parent="FuelArea" unique_id=1730034824]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.572998)
 material_override = SubResource("StandardMaterial3D_ngefn")
 mesh = SubResource("21")
 skeleton = NodePath("../..")
 
-[node name="StaticBody" type="StaticBody3D" parent="FuelArea/Runway"]
+[node name="StaticBody" type="StaticBody3D" parent="FuelArea/Runway" unique_id=1001590457]
 
-[node name="CollisionShape" type="CollisionShape3D" parent="FuelArea/Runway/StaticBody"]
+[node name="CollisionShape" type="CollisionShape3D" parent="FuelArea/Runway/StaticBody" unique_id=451534090]
 shape = SubResource("23")
 
-[node name="MeshInstance" type="MeshInstance3D" parent="FuelArea"]
+[node name="MeshInstance" type="MeshInstance3D" parent="FuelArea" unique_id=1343769962]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -49.9, 0)
 material_override = SubResource("StandardMaterial3D_17jb6")
 mesh = SubResource("35")
 
-[node name="StaticBody" type="StaticBody3D" parent="FuelArea/MeshInstance"]
+[node name="StaticBody" type="StaticBody3D" parent="FuelArea/MeshInstance" unique_id=2066470715]
 
-[node name="CollisionShape" type="CollisionShape3D" parent="FuelArea/MeshInstance/StaticBody"]
+[node name="CollisionShape" type="CollisionShape3D" parent="FuelArea/MeshInstance/StaticBody" unique_id=976695559]
 shape = SubResource("37")
 
-[node name="BatteryArea" type="Area3D" parent="."]
+[node name="BatteryArea" type="Area3D" parent="." unique_id=41183157]
 transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 603.644, 766.776, 2538.54)
 
-[node name="CollisionShape" type="CollisionShape3D" parent="BatteryArea"]
+[node name="CollisionShape" type="CollisionShape3D" parent="BatteryArea" unique_id=1814194363]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.28393, 0.462433)
 shape = SubResource("30")
 
-[node name="MeshInstance" type="MeshInstance3D" parent="BatteryArea"]
+[node name="MeshInstance" type="MeshInstance3D" parent="BatteryArea" unique_id=1824851776]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.1, 0)
 material_override = SubResource("StandardMaterial3D_yavnk")
 mesh = SubResource("26")
 
-[node name="BatteryIcon" type="MeshInstance3D" parent="BatteryArea/MeshInstance"]
+[node name="BatteryIcon" type="MeshInstance3D" parent="BatteryArea/MeshInstance" unique_id=868702627]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.252783, 4.54814, 0.147461)
 material_override = SubResource("StandardMaterial3D_28ibu")
 mesh = SubResource("28")
 skeleton = NodePath("../../..")
 
-[node name="Interface" type="Control" parent="."]
+[node name="Interface" type="Control" parent="." unique_id=1109653080]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -707,7 +732,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="UIEnginePowerL1" parent="Interface" instance=ExtResource("5")]
+[node name="UIEnginePowerL1" parent="Interface" unique_id=1521147935 instance=ExtResource("5")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -718,7 +743,7 @@ offset_right = 72.0
 offset_bottom = -8.0
 grow_vertical = 0
 
-[node name="Label" type="Label" parent="Interface/UIEnginePowerL1"]
+[node name="Label" type="Label" parent="Interface/UIEnginePowerL1" unique_id=1709648632]
 layout_mode = 0
 offset_left = 6.0
 offset_top = 80.0
@@ -731,7 +756,7 @@ text = "Left 1
 < R    4 > "
 horizontal_alignment = 1
 
-[node name="UIEnginePowerL2" parent="Interface" instance=ExtResource("5")]
+[node name="UIEnginePowerL2" parent="Interface" unique_id=1630193796 instance=ExtResource("5")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -742,7 +767,7 @@ offset_right = 138.0
 offset_bottom = -8.0
 grow_vertical = 0
 
-[node name="Label" type="Label" parent="Interface/UIEnginePowerL2"]
+[node name="Label" type="Label" parent="Interface/UIEnginePowerL2" unique_id=891211175]
 layout_mode = 0
 offset_left = 6.0
 offset_top = 80.0
@@ -755,7 +780,7 @@ text = "Left 2
 < T    5 > "
 horizontal_alignment = 1
 
-[node name="UIEnginePowerR2" parent="Interface" instance=ExtResource("5")]
+[node name="UIEnginePowerR2" parent="Interface" unique_id=1852179691 instance=ExtResource("5")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -766,7 +791,7 @@ offset_right = 204.0
 offset_bottom = -8.0
 grow_vertical = 0
 
-[node name="Label" type="Label" parent="Interface/UIEnginePowerR2"]
+[node name="Label" type="Label" parent="Interface/UIEnginePowerR2" unique_id=100435682]
 layout_mode = 0
 offset_left = 6.0
 offset_top = 80.0
@@ -779,7 +804,7 @@ text = "Right 2
 < Y    6 > "
 horizontal_alignment = 1
 
-[node name="UIEnginePowerR1" parent="Interface" instance=ExtResource("5")]
+[node name="UIEnginePowerR1" parent="Interface" unique_id=237260426 instance=ExtResource("5")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -790,7 +815,7 @@ offset_right = 270.0
 offset_bottom = -8.0
 grow_vertical = 0
 
-[node name="Label" type="Label" parent="Interface/UIEnginePowerR1"]
+[node name="Label" type="Label" parent="Interface/UIEnginePowerR1" unique_id=900396943]
 layout_mode = 0
 offset_left = 6.0
 offset_top = 80.0
@@ -803,7 +828,7 @@ text = "Right 1
 < U    7 > "
 horizontal_alignment = 1
 
-[node name="UIFuelLevel1" parent="Interface" instance=ExtResource("6")]
+[node name="UIFuelLevel1" parent="Interface" unique_id=631162404 instance=ExtResource("6")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -814,7 +839,7 @@ offset_right = 341.0
 offset_bottom = -8.0
 grow_vertical = 0
 
-[node name="Label" type="Label" parent="Interface/UIFuelLevel1"]
+[node name="Label" type="Label" parent="Interface/UIFuelLevel1" unique_id=1176567797]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -830,7 +855,7 @@ grow_vertical = 0
 theme_override_font_sizes/font_size = 10
 text = "Z"
 
-[node name="UIFuelLevel2" parent="Interface" instance=ExtResource("6")]
+[node name="UIFuelLevel2" parent="Interface" unique_id=807661975 instance=ExtResource("6")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -841,7 +866,7 @@ offset_right = 406.0
 offset_bottom = -8.0
 grow_vertical = 0
 
-[node name="Label" type="Label" parent="Interface/UIFuelLevel2"]
+[node name="Label" type="Label" parent="Interface/UIFuelLevel2" unique_id=654706580]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -857,7 +882,7 @@ grow_vertical = 0
 theme_override_font_sizes/font_size = 10
 text = "X"
 
-[node name="UIFuelLevel3" parent="Interface" instance=ExtResource("6")]
+[node name="UIFuelLevel3" parent="Interface" unique_id=835997064 instance=ExtResource("6")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -868,7 +893,7 @@ offset_right = 471.0
 offset_bottom = -8.0
 grow_vertical = 0
 
-[node name="Label" type="Label" parent="Interface/UIFuelLevel3"]
+[node name="Label" type="Label" parent="Interface/UIFuelLevel3" unique_id=188432073]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -884,7 +909,7 @@ grow_vertical = 0
 theme_override_font_sizes/font_size = 10
 text = "C"
 
-[node name="UIBattery" parent="Interface" instance=ExtResource("6")]
+[node name="UIBattery" parent="Interface" unique_id=373574961 instance=ExtResource("6")]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -897,7 +922,7 @@ grow_vertical = 0
 ActiveColor = Color(0.14902, 0.847059, 0.305882, 1)
 Caption = "Battery"
 
-[node name="UILandingGear" parent="Interface" instance=ExtResource("23")]
+[node name="UILandingGear" parent="Interface" unique_id=2082198062 instance=ExtResource("23")]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -911,7 +936,7 @@ offset_bottom = -8.0
 grow_horizontal = 0
 grow_vertical = 0
 
-[node name="UIFlaps" parent="Interface" instance=ExtResource("9")]
+[node name="UIFlaps" parent="Interface" unique_id=1910862462 instance=ExtResource("9")]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -925,7 +950,7 @@ offset_bottom = -8.0
 grow_horizontal = 0
 grow_vertical = 0
 
-[node name="UIAttitude" parent="Interface" instance=ExtResource("10")]
+[node name="UIAttitude" parent="Interface" unique_id=886486016 instance=ExtResource("10")]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -939,7 +964,7 @@ offset_bottom = -8.0
 grow_horizontal = 0
 grow_vertical = 0
 
-[node name="UIAltSpeed" parent="Interface" instance=ExtResource("18")]
+[node name="UIAltSpeed" parent="Interface" unique_id=1910879951 instance=ExtResource("18")]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -952,9 +977,8 @@ offset_right = -4.0
 offset_bottom = -8.0
 grow_horizontal = 0
 grow_vertical = 0
-AircraftNode = NodePath("../../Aircraft")
 
-[node name="UITemperature" parent="Interface" instance=ExtResource("11")]
+[node name="UITemperature" parent="Interface" unique_id=842108415 instance=ExtResource("11")]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -967,9 +991,8 @@ offset_right = -4.0
 offset_bottom = -140.0
 grow_horizontal = 0
 grow_vertical = 0
-AircraftNode = NodePath("../../Aircraft")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="Interface"]
+[node name="RichTextLabel" type="RichTextLabel" parent="Interface" unique_id=1933822593]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -999,7 +1022,7 @@ Q,E - Rudder left/right (yaw)
 G,B - Flaps up/down
 J,M - Landing gear up/down"
 
-[node name="Hint" type="Label" parent="Interface"]
+[node name="Hint" type="Label" parent="Interface" unique_id=1260235856]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -1013,19 +1036,9 @@ theme_override_font_sizes/font_size = 12
 text = "Park on runway to refuel connected tanks
 Park on charger box to recharge battery"
 
-[node name="BtnBack" type="Button" parent="Interface"]
+[node name="BtnBack" type="Button" parent="Interface" unique_id=1279090043]
 layout_mode = 0
 focus_mode = 0
 text = "<- Back to example list"
 
-[connection signal="crashed" from="Aircraft" to="." method="_on_Aircraft_crashed"]
-[connection signal="moved" from="Aircraft" to="." method="_on_Aircraft_moved"]
-[connection signal="parked" from="Aircraft" to="." method="_on_Aircraft_parked"]
-[connection signal="update_interface" from="Aircraft/EngineL1" to="Aircraft/Model/MovingParts/EngineL1" method="_on_Engine_update_interface"]
-[connection signal="update_interface" from="Aircraft/EngineL2" to="Aircraft/Model/MovingParts/EngineL2" method="_on_Engine_update_interface"]
-[connection signal="update_interface" from="Aircraft/EngineR2" to="Aircraft/Model/MovingParts/EngineR2" method="_on_Engine_update_interface"]
-[connection signal="update_interface" from="Aircraft/EngineR1" to="Aircraft/Model/MovingParts/EngineR1" method="_on_Engine_update_interface"]
-[connection signal="update_interface" from="Aircraft/Steering" to="Aircraft/Model/MovingParts/Steering" method="_on_Steering_update_interface"]
-[connection signal="update_interface" from="Aircraft/Flaps" to="Aircraft/Model/MovingParts/Flaps" method="_on_Flaps_update_interface"]
-[connection signal="update_interface" from="Aircraft/LandingGear" to="Aircraft/Model/MovingParts/LandingGear" method="_on_LandingGear_update_interface"]
 [connection signal="pressed" from="Interface/BtnBack" to="." method="_on_BtnBack_pressed"]

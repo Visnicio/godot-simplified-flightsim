@@ -34,7 +34,6 @@ func _ready():
 		add_child(sfx_player)
 		sfx_player.stream = FlapSoundLoop
 	
-	ProcessPhysics = true
 	ModuleType = "flaps"
 	
 	if ui_node:

@@ -14,16 +14,15 @@
 # ControlSteering.gd -> shows an example of input handling via input map from the Godot project
 #   settings (which is probably what you should do for a regular game)
 
-extends AircraftModule
-class_name AircraftModule_ControlSteering
+extends AircraftInputModule
+class_name AircraftModule_InputSteering
 
-@export var ControlActive: bool = true
+## There should be only one steering and one steering control in the aircraft
+var steering_module: AircraftModule_Steering = null
 
-# There should be only one steering and one steering control in the aircraft
-var steering_module = null
-
-func _ready():
-	ReceiveInput = true
+# removed because it removed the intended use of Export, if I set it to false on export it would still receive input because of this
+#func _ready():
+	#ReceiveInput = true
 
 
 func setup(aircraft_node):
@@ -32,7 +31,8 @@ func setup(aircraft_node):
 	print("steering found: %s" % str(steering_module))
 
 func receive_input(event):
-	if (not steering_module) or (not ControlActive):
+	if steering_module == null:
+		push_warning("No Steering Module in this Aircraft - " + str(aircraft))
 		return
 	
 	if (event is InputEventKey) and (not event.echo):

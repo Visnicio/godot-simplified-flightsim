@@ -7,7 +7,6 @@ class_name AircraftModule_Engine
 signal update_interface(values)
 
 @export var PowerFactor: float = 20.0
-@export var EnginePosition: Vector3 = Vector3.ZERO # Deprecated, use node's own position instead
 
 @export var EngineSoundLoop: AudioStream
 @export var EngineSoundStart: AudioStream
@@ -50,7 +49,6 @@ func _ready():
 	if ui_node:
 		connect("update_interface", Callable(ui_node, "update_interface"))
 	
-	ProcessPhysics = true
 	ModuleType = "engine"
 	UsesEnergy = true
 	EnergyType = "fuel"
@@ -59,6 +57,8 @@ func setup(aircraft_node):
 	aircraft = aircraft_node
 	request_update_interface()
 
+func process_render_frame(delta) -> void:
+	pass
 
 func process_physic_frame(delta):
 	if aircraft and is_engine_working:

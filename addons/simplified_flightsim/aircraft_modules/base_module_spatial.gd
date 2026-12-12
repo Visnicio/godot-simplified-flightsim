@@ -36,11 +36,11 @@
 
 
 @icon("res://addons/simplified_flightsim/aircraft_modules/AircraftModule_Spatial_icon.png")
+@abstract
 class_name AircraftModuleSpatial
 extends Node3D
 
-@export var ReceiveInput: bool = false
-@export var ProcessPhysics: bool = false
+@export var ProcessPhysics: bool = true
 @export var ProcessRender: bool = false
 @export var ModuleType: String = ""
 @export var ModuleTags = [] # (Array, String)
@@ -52,11 +52,8 @@ var aircraft = null
 func setup(aircraft_node):
 	aircraft = aircraft_node
 
-#func receive_input(event):
-#	pass
+@abstract
+func process_physic_frame(delta: float) -> void
 
-#func process_physic_frame(delta):
-#	pass
-
-#func process_render_frame(delta):
-#	pass
+@abstract
+func process_render_frame(delta) -> void
