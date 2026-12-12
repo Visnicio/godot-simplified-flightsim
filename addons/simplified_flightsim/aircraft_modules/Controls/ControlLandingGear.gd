@@ -14,7 +14,7 @@
 # ControlSteering.gd -> shows an example of input handling via input map from the Godot project
 #   settings (which is probably what you should do for a regular game)
 
-extends AircraftModule
+extends AircraftInputModule
 class_name AircraftModule_ControlLandingGear
 
 # Restricting landing gears to a tag can be used to control a group of gears only
@@ -23,12 +23,12 @@ class_name AircraftModule_ControlLandingGear
 # while the ship could also have a "feet" gear to e.g. land upright on mud
 @export var RestrictGearToTag: bool = false
 @export var SearchTag: String = ""
-@export var ControlActive: bool = true
 
 var landing_gear_modules = []
 
-func _ready():
-	ReceiveInput = true
+# removed because it removed the intended use of Export, if I set it to false on export it would still receive input because of this
+#func _ready():
+	#ReceiveInput = true
 
 func setup(aircraft_node):
 	aircraft = aircraft_node
@@ -40,9 +40,6 @@ func setup(aircraft_node):
 
 
 func receive_input(event):
-	if not ControlActive:
-		return
-	
 	if (event is InputEventKey) and (not event.echo):
 		if event.pressed:
 			match event.keycode:

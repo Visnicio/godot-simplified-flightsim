@@ -14,7 +14,7 @@
 # ControlSteering.gd -> shows an example of input handling via input map from the Godot project
 #   settings (which is probably what you should do for a regular game)
 
-extends AircraftModule
+extends AircraftInputModule
 class_name AircraftModule_ControlEnergyContainer
 
 # Restricting containers to a tag can be used to control a group of containers only
@@ -22,14 +22,14 @@ class_name AircraftModule_ControlEnergyContainer
 # inspector to control only the container with the "3" tag 
 @export var RestrictEnergyContainerToTag: bool = false
 @export var SearchTag: String = ""
-@export var ControlActive: bool = true
 
 @export var KeyToggle: Key = Key.KEY_Z
 
 var energy_containers = []
 
-func _ready():
-	ReceiveInput = true
+# removed because it removed the intended use of Export, if I set it to false on export it would still receive input because of this
+#func _ready():
+	#ReceiveInput = true
 	
 func setup(aircraft_node):
 	aircraft = aircraft_node
@@ -40,9 +40,6 @@ func setup(aircraft_node):
 	print("energy containers found: %s" % str(energy_containers))
 
 func receive_input(event):
-	if not ControlActive:
-		return
-	
 	if (event is InputEventKey) and (not event.echo):
 		if event.pressed:
 			match event.keycode:
