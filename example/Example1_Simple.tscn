@@ -14,11 +14,11 @@
 [ext_resource type="PackedScene" uid="uid://bu2hixfhu8ndm" path="res://example/ui/UIEnginePower/UIEnginePower.tscn" id="10"]
 [ext_resource type="Script" uid="uid://0y17il2ynath" path="res://addons/simplified_flightsim/aircraft_modules/LandingGear/LandingGear.gd" id="10_00p5e"]
 [ext_resource type="AudioStream" uid="uid://bouv88p2spjty" path="res://example/sfx/aircraft_modules/engine/engine_start.wav" id="10_ls6y8"]
-[ext_resource type="Script" uid="uid://tar6fa1l3meh" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlEngine.gd" id="11_loyvw"]
+[ext_resource type="Script" uid="uid://tar6fa1l3meh" path="res://addons/simplified_flightsim/aircraft_modules/Input/InputEngine.gd" id="11_loyvw"]
 [ext_resource type="PackedScene" uid="uid://b1g724kq6318l" path="res://example/scenes/CameraTripod/CameraTripod.tscn" id="12"]
-[ext_resource type="Script" uid="uid://dqfd1gu1lnq41" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlSteering.gd" id="12_ls6y8"]
-[ext_resource type="Script" uid="uid://k7mh7rsgj3ty" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlLandingGear.gd" id="13_irqbj"]
-[ext_resource type="Script" uid="uid://om06yw3lak6c" path="res://addons/simplified_flightsim/aircraft_modules/Controls/ControlFlaps.gd" id="14_awyo3"]
+[ext_resource type="Script" uid="uid://dqfd1gu1lnq41" path="res://addons/simplified_flightsim/aircraft_modules/Input/InputSteering.gd" id="12_ls6y8"]
+[ext_resource type="Script" uid="uid://k7mh7rsgj3ty" path="res://addons/simplified_flightsim/aircraft_modules/Input/InputLandingGear.gd" id="13_irqbj"]
+[ext_resource type="Script" uid="uid://om06yw3lak6c" path="res://addons/simplified_flightsim/aircraft_modules/Input/InputFlaps.gd" id="14_awyo3"]
 [ext_resource type="PackedScene" uid="uid://bgan3cw2iq6hy" path="res://example/scenes/Airplane/visuals/Flaps/Flaps.tscn" id="15"]
 [ext_resource type="Script" uid="uid://biximbfwv38a5" path="res://addons/simplified_flightsim/aircraft_modules/Instruments/InstrumentAttitude.gd" id="15_krghr"]
 [ext_resource type="PackedScene" uid="uid://nhbm7re0glcb" path="res://example/scenes/Airplane/visuals/LandingGear/LandingGear.tscn" id="19"]
@@ -263,16 +263,13 @@ metadata/_custom_type_script = "uid://0y17il2ynath"
 [node name="AircraftModule_ControlEngine" type="Node" parent="Aircraft" unique_id=1062714812]
 script = ExtResource("11_loyvw")
 ReceiveInput = true
-metadata/_custom_type_script = "uid://tar6fa1l3meh"
 
 [node name="AircraftModule_ControlLandingGear" type="Node" parent="Aircraft" unique_id=955348704]
 script = ExtResource("13_irqbj")
 ReceiveInput = true
-metadata/_custom_type_script = "uid://k7mh7rsgj3ty"
 
 [node name="AircraftModule_ControlFlaps" type="Node" parent="Aircraft" unique_id=1602177877]
 script = ExtResource("14_awyo3")
-metadata/_custom_type_script = "uid://om06yw3lak6c"
 
 [node name="AircraftModule_InstrumentAttitude" type="Node" parent="Aircraft" unique_id=738649800]
 script = ExtResource("15_krghr")
@@ -282,7 +279,6 @@ metadata/_custom_type_script = "uid://biximbfwv38a5"
 [node name="AircraftModule_ControlSteering" type="Node" parent="Aircraft" unique_id=1649390613]
 script = ExtResource("12_ls6y8")
 ReceiveInput = true
-metadata/_custom_type_script = "uid://dqfd1gu1lnq41"
 
 [node name="CameraTripod" parent="." unique_id=926087640 instance=ExtResource("12")]
 TargetNode = NodePath("../Aircraft")
